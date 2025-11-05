@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - School ERP</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(120deg, #005792, #009688);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .login-container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+            width: 200px;
+        }
+        h2 {
+            margin-bottom: 20px;
+            color: #005792;
+        }
+        .login-btn {
+            display: block;
+            width: 100%;
+            margin: 10px 0;
+            padding: 15px;
+            font-size: 16px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            color: white;
+        }
+        .teacher-btn {
+            background: #005792;
+        }
+        .student-btn {
+            background: #009688;
+        }
+        .login-btn:hover {
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="login-container">
+        <h2>Login as</h2>
+        <button class="login-btn student-btn" onclick="location.href='admin.php'">Admin</button>
+        <button class="login-btn teacher-btn" onclick="location.href='teacher_login.php'">Teacher</button>
+        <button class="login-btn student-btn" onclick="location.href='student_login.php'">Student</button>
+  
+    </div>
+</body>
+</html>
